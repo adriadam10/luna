@@ -2933,6 +2933,7 @@
     "GoWriteRefreshRequired": "This snapshot cannot be saved again. Verify data, discard drafts and refresh. Explicitly resolve any outer transaction first.",
     "GoWriteCellHint": "Ctrl+Enter aplica el cambio. Los números se envían como texto para no perder precisión. Texto vacío, NULL y DEFAULT son distintos; DEFAULT solo omite la columna en filas nuevas.",
     "GoWriteStage": "Preparar cambio",
+    "GoFillSkipped": "{changed} celdas cambiadas; {skipped} sin cambiar (no editables o no numéricas)",
     "GoWritePreviewHint": "Review SQL and operation counts. Confirmation still enforces command filtering, warning consent and ticket review.",
     "GoWriteTransactionHint": "Autocommit uses a separate transaction. Existing transactions remain uncommitted. Failures and disconnects are never automatically retried.",
     "GoWriteBrowse": "Edit table data",
