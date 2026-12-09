@@ -35,6 +35,9 @@
 5. 元数据使用 HTTP 按需读取；执行状态继续使用现有 SSE。此次不增加 WebSocket。
 6. 断线仍可编辑 SQL；任何重连、事件恢复、切换页签都不得自动重放 SQL。
 7. 草稿默认只在内存中保留。未经企业策略允许，不自动把 SQL 写入 localStorage、sessionStorage、IndexedDB、Electron 文件或其他浏览器磁盘存储。
+   Fork note (local-patches): this deployment allows it. `localHistory.ts` keeps the last 50 drafts and executions per
+   asset/account in localStorage for 14 days so a browser crash or reboot does not lose unsaved SQL. Each user can turn
+   it off from the history popover; turning it off wipes what is stored.
 
 ## 2. 改版前的问题
 
